@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>ProbablyLegit Marketplace</title>
+        <meta name="description" content="ProbablyLegit Marketplace for computer components">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo-container">
+                <div class="logo-placeholder">PL</div>
+                <div class="brand-name">ProbablyLegit</div>
+            </div>
+            
+            <div class="header-actions">
+                <button class="header-btn">Sign In</button>
+                <button class="header-btn">Register</button>
+            </div>
+        </header>
+
+        <div id="mySidenav" class="sidenav">
+          <a class="nav-link" href="#">Izveidot jaunu reklāmu</a>
+          <a class="nav-link" href="#">Konts</a>
+          <a class="nav-link" href="#">Kategorījas</a>
+          <a class="nav-link" href="#">Kontakti</a>
+          <a class="nav-link close-option" href="javascript:void(0)" onclick="closeNav()">Aizvērt</a>
+      </div>
+
+        <div id="main">
+            <span class="openbtn" onclick="openNav()">&#9776;</span>
+            
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">Probably<span>Legit</span></h1>
+                    <p class="hero-subtitle">Marketplace, kas ir droši vien legit (bet par tavu K/D attiecību mēs neatbildam)</p>
+                    <p class="hero-description">Vieta, kur pirkt un pārdot datorus ir… nu, droši vien ok. (Noteikti drošāk nekā tikties ar džeku stāvlaukumā 2 naktī.)</p>
+                    <div class="hero-actions">
+                        <button class="cta-primary">Pārlūkot komponentus</button>
+                        <button class="cta-secondary">Pārdot aparatūru</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">15K+</span>
+                            <span class="stat-label">Lietotāji</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Kaut kādi%</span>
+                            <span class="stat-label">pārbaudīti pārdevēji</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Palīdzība</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="icons-grid">
+                        <div class="grid-item">
+                            <div class="icon">💻</div>
+                            <div class="icon-text">CPU</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🎮</div>
+                            <div class="icon-text">GPU</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🧠</div>
+                            <div class="icon-text">RAM</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🔌</div>
+                            <div class="icon-text">Motherboard</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">💾</div>
+                            <div class="icon-text">Storage</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">⚡</div>
+                            <div class="icon-text">PSU</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">❄️</div>
+                            <div class="icon-text">Cooling</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🖥️</div>
+                            <div class="icon-text">Case</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🖥️</div>
+                            <div class="icon-text">Monitor</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">⌨️</div>
+                            <div class="icon-text">Keyboard</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🖱️</div>
+                            <div class="icon-text">Mouse</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🎧</div>
+                            <div class="icon-text">Headset</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">📡</div>
+                            <div class="icon-text">Networking</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🔗</div>
+                            <div class="icon-text">Cables</div>
+                        </div>
+                        <div class="grid-item">
+                            <div class="icon">🪟</div>
+                            <div class="icon-text">Operating Systems</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          
+            <div class="row">
+              <div class="column">
+                  <div class="card" onclick="openModal('modal1')">
+                      <h3>Atlaides, kas (droši vien) ir legit</h3>
+                      <p>No mēbelēm līdz sīkām ierīcēm – atrodi mantas, kas vēl ilgi noderēs. Cenas, kas patiks, un pārdevēji, kas ir… nu jā, droši vien legit.</p>
+                      <button class="card-btn">Uzzināt vairāk</button>
+                  </div>
+              </div>
+          
+              <div class="column">
+                  <div class="card" onclick="openModal('modal2')">
+                      <h3>Atbrīvo vietu, iegūsti naudu</h3>
+                      <p>Vai skapī krājas nevajadzīgas lietas? Ieliec sludinājumu pāris minūtēs un ļauj kādam citam dot otrās mājas. Ātri, vienkārši un, jā – pavisam legit.</p>
+                      <button class="card-btn">Uzzināt vairāk</button>
+                  </div>
+              </div>
+              
+              <div class="column">
+                  <div class="card" onclick="openModal('modal3')">
+                      <h3>Paturam lietas (gandrīz) legitas</h3>
+                      <p>Mēs atsijājam dīvainības, lai tev būtu mierīgs prāts. Pārbaudīti lietotāji, droši darījumi un humora piesitiens – jo dzīve ir par īsu, lai stresotu par sludinājumiem.</p>
+                      <button class="card-btn">Uzzināt vairāk</button>
+                  </div>
+              </div>
+          </div>
+          
+          <div id="modal1" class="modal">
+              <div class="modal-content">
+                  <span class="close-modal" onclick="closeModal('modal1')">&times;</span>
+                  <h2>Atlaides, kas (droši vien) ir legit</h2>
+                  <div class="modal-body">
+                      <p>Mūsu atlaižu sistēma ir izveidota, lai jūs varētu atrast patiesi labus piedāvājumus bez jebkādiem paslēptiem nodokļiem vai pārsteigumiem.</p>
+                      <ul>
+                          <li>✅ Reālas atlaides līdz 70%</li>
+                          <li>✅ Pārbaudīti pārdevēji</li>
+                          <li>✅ Transparenti nosacījumi</li>
+                          <li>✅ Atbalsts 24/7</li>
+                      </ul>
+                      <p>Visi mūsu pārdevēji ir verificēti, un mēs uzraudzām katru darījumu, lai nodrošinātu jūsu drošību.</p>
+                  </div>
+                  <div class="modal-actions">
+                      <button class="modal-btn primary">Apskatīt atlaides</button>
+                      <button class="modal-btn secondary" onclick="closeModal('modal1')">Aizvērt</button>
+                  </div>
+              </div>
+          </div>
+          
+          <div id="modal2" class="modal">
+              <div class="modal-content">
+                  <span class="close-modal" onclick="closeModal('modal2')">&times;</span>
+                  <h2>Atbrīvo vietu, iegūsti naudu</h2>
+                  <div class="modal-body">
+                      <p>Pārdodiet nevajadzīgās lietas un nopelniet naudu, vienlaikus atbrīvojot vietu savā mājā.</p>
+                      <ul>
+                          <li>🚀 Sludinājums iekšā 5 minūtēs</li>
+                          <li>🛡️ Droši maksājumi</li>
+                          <li>📱 Vienkārša komunikācija</li>
+                          <li>⭐ Pārdevēja vērtējumi</li>
+                      </ul>
+                      <p>Mūsu platforma padara pārdošanu vienkāršu un drošu. Vienkārši augšupielādējiet fotogrāfijas, pievienojiet aprakstu un sāciet saņemt piedāvājumus!</p>
+                  </div>
+                  <div class="modal-actions">
+                      <button class="modal-btn primary">Sākt pārdot</button>
+                      <button class="modal-btn secondary" onclick="closeModal('modal2')">Aizvērt</button>
+                  </div>
+              </div>
+          </div>
+          
+          <div id="modal3" class="modal">
+              <div class="modal-content">
+                  <span class="close-modal" onclick="closeModal('modal3')">&times;</span>
+                  <h2>Paturam lietas (gandrīz) legitas</h2>
+                  <div class="modal-body">
+                      <p>Mēs rūpējamies par to, lai jūsu pieredze būtu pēc iespējas drošāka un patīkamāka.</p>
+                      <ul>
+                          <li>🔒 Verificēti lietotāji</li>
+                          <li>📊 Transparenti vērtējumi</li>
+                          <li>🛡️ Naudas atgriešanas garantija</li>
+                          <li>📞 Atbalsts jebkurā brīdī</li>
+                      </ul>
+                      <p>Mūsu komanda aktīvi moderē sludinājumus un atbalsta lietotājus, lai nodrošinātu labāko iespējamo pieredzi.</p>
+                  </div>
+                  <div class="modal-actions">
+                      <button class="modal-btn primary">Pieteikties verificācijai</button>
+                      <button class="modal-btn secondary" onclick="closeModal('modal3')">Aizvērt</button>
+                  </div>
+              </div>
+          </div>
+        </div>
+        
+        <script>
+            function openNav() {
+    document.getElementById("mySidenav").style.width = "300px";
+    document.getElementById("main").style.marginLeft = "300px";
+    document.body.style.overflow = "hidden";
+}
+
+function closeNav() {
+    document.getElementById("mySidenav").style.width = "0";
+    document.getElementById("main").style.marginLeft = "0";
+    document.body.style.overflow = "auto";
+}
+
+function openModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) {
+        modal.style.display = "block";
+        document.body.style.overflow = "hidden";
+    }
+}
+
+function closeModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) {
+        modal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+}
+
+
+        </script>
+    </body>
+</html>
